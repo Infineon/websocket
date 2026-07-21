@@ -1,0 +1,13 @@
+docs
+configs
+images
+websocket-doxy.h
+snippets
+
+# Not required executeable for tools
+$(SEARCH_wslay)/lib/includes/wslay
+$(SEARCH_wslay)/cmake
+$(SEARCH_wslay)/doc
+$(SEARCH_wslay)/examples
+$(SEARCH_wslay)/m4
+$(SEARCH_wslay)/tests

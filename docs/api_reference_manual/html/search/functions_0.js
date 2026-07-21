@@ -1,0 +1,26 @@
+var searchData=
+[
+  ['mtb_5fwebsocket_5fbroadcast_5fto_5fall',['mtb_websocket_broadcast_to_all',['../group__websocket__api__functions.html#ga4b666b2f5ca0ca89709de04566d13412',1,'mtb_websocket.h']]],
+  ['mtb_5fwebsocket_5fbroadcast_5fto_5fgroup',['mtb_websocket_broadcast_to_group',['../group__websocket__api__functions.html#ga49ff892ea0dbe8c18b54ebfb3719336f',1,'mtb_websocket.h']]],
+  ['mtb_5fwebsocket_5fconnect',['mtb_websocket_connect',['../group__websocket__api__functions.html#gae80380c2cd6c0c5846b91c2ec18045d7',1,'mtb_websocket.h']]],
+  ['mtb_5fwebsocket_5fconnection_5fstatus',['mtb_websocket_connection_status',['../group__websocket__api__functions.html#gaf3d8ef37f40bd0f0091cc1dc856e028f',1,'mtb_websocket.h']]],
+  ['mtb_5fwebsocket_5fcreate_5fclient',['mtb_websocket_create_client',['../group__websocket__api__functions.html#ga14d389b28316091db382bfecabccd829',1,'mtb_websocket.h']]],
+  ['mtb_5fwebsocket_5fcreate_5fserver',['mtb_websocket_create_server',['../group__websocket__api__functions.html#gace10528c78309a42a81082f8080fa836',1,'mtb_websocket.h']]],
+  ['mtb_5fwebsocket_5fdeinit',['mtb_websocket_deinit',['../group__websocket__api__functions.html#gac9c187e17b67d35d47c211f429706227',1,'mtb_websocket.h']]],
+  ['mtb_5fwebsocket_5fdelete',['mtb_websocket_delete',['../group__websocket__api__functions.html#gaf013b2c79b55129b9fded6f64adbec8c',1,'mtb_websocket.h']]],
+  ['mtb_5fwebsocket_5fderegister_5fevent_5fcallback',['mtb_websocket_deregister_event_callback',['../group__websocket__api__functions.html#ga850e1c206c8d0071739e2b8423b814cb',1,'mtb_websocket.h']]],
+  ['mtb_5fwebsocket_5fdisconnect',['mtb_websocket_disconnect',['../group__websocket__api__functions.html#ga364594777db0f328ce6f6c29e3468756',1,'mtb_websocket.h']]],
+  ['mtb_5fwebsocket_5fdisconnect_5fclient',['mtb_websocket_disconnect_client',['../group__websocket__api__functions.html#ga123fd8d679e081ad4dfab1f130f68927',1,'mtb_websocket.h']]],
+  ['mtb_5fwebsocket_5fget_5fclient_5faddress',['mtb_websocket_get_client_address',['../group__websocket__api__functions.html#ga497795ad3db5896016ea25031656ba29',1,'mtb_websocket.h']]],
+  ['mtb_5fwebsocket_5fget_5fclient_5finfo',['mtb_websocket_get_client_info',['../group__websocket__api__functions.html#gafb66d74f4c09fe804d4afe3f4c9bab4f',1,'mtb_websocket.h']]],
+  ['mtb_5fwebsocket_5fget_5fconnected_5fclients',['mtb_websocket_get_connected_clients',['../group__websocket__api__functions.html#ga8c743998933003be012c40a81e6589ea',1,'mtb_websocket.h']]],
+  ['mtb_5fwebsocket_5fget_5fnumber_5fof_5fclients',['mtb_websocket_get_number_of_clients',['../group__websocket__api__functions.html#ga01ce21d4c8c406f7ab8899cbb13b43e7',1,'mtb_websocket.h']]],
+  ['mtb_5fwebsocket_5fget_5fport',['mtb_websocket_get_port',['../group__websocket__api__functions.html#ga28aaccc61fcb567e6e089848d643cd8b',1,'mtb_websocket.h']]],
+  ['mtb_5fwebsocket_5fget_5frole',['mtb_websocket_get_role',['../group__websocket__api__functions.html#gae1dbe419d2422be376b397e06e2fc95d',1,'mtb_websocket.h']]],
+  ['mtb_5fwebsocket_5finit',['mtb_websocket_init',['../group__websocket__api__functions.html#gacfa99d93198e80a355ca73ba85f8ceca',1,'mtb_websocket.h']]],
+  ['mtb_5fwebsocket_5fregister_5fevent_5fcallback',['mtb_websocket_register_event_callback',['../group__websocket__api__functions.html#gac35fe6668a1cdbd86e6bedc438a9b10a',1,'mtb_websocket.h']]],
+  ['mtb_5fwebsocket_5fsend',['mtb_websocket_send',['../group__websocket__api__functions.html#gaba491b45cfee6bd954abc6fbba6947d2',1,'mtb_websocket.h']]],
+  ['mtb_5fwebsocket_5fsend_5fto_5fclient',['mtb_websocket_send_to_client',['../group__websocket__api__functions.html#ga732e89e5c98cd764289452288a62730d',1,'mtb_websocket.h']]],
+  ['mtb_5fwebsocket_5fserver_5fstart',['mtb_websocket_server_start',['../group__websocket__api__functions.html#ga9a3a2943038c25bf5b6a6da3642bbdb7',1,'mtb_websocket.h']]],
+  ['mtb_5fwebsocket_5fserver_5fstop',['mtb_websocket_server_stop',['../group__websocket__api__functions.html#ga30c06224de9639b8b493bb14865557d7',1,'mtb_websocket.h']]]
+];
