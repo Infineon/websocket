@@ -5,7 +5,7 @@ Refer to the [README.md](./README.md) for a complete description of the WebSocke
 
 ## Known Issues
 | Problem | Workaround |
-| ------- | ---------- |
+| :--- | :--- |
 | WebSocket extensions (compression, per-message-deflate) are not supported | Currently, no workaround is available. Extension support will be added in a future release. |
 | Advanced subprotocol negotiation requires manual handling | Applications should handle complex subprotocol selection manually if required. Enhanced subprotocol support will be added in a future release. |
 | Maximum frame size is limited to 1MB for memory management | For applications requiring larger frames, consider implementing application-level message fragmentation. |
@@ -13,6 +13,10 @@ Refer to the [README.md](./README.md) for a complete description of the WebSocke
 
 
 ## Changelog
+
+### v1.1.0
+- Documentation updates to make documentation AI-friendly, minor fixes for the assets to make them Hobsification-compatible and minor code update.
+- Added MbedTLS v4.2 support
 
 ### v1.0.0
 This version of WebSocket library supports :
@@ -27,16 +31,3 @@ This version of WebSocket library supports :
 - Thread-safe and robust resource cleanup.
 - Logging and error reporting for easier debugging.
 - Example code and documentation for quick start.
-
-### Supported Software and Tools
-This version of the library was validated for compatibility with the following software and tools:
-
-| Software and Tools                                        | Version |
-| :---                                                      | :----:  |
-| ModusToolbox&trade; Software Environment                  | 3.6     |
-| ModusToolbox&trade; Device Configurator                   | 5.50    |
-| GCC Compiler                                              | 14.2.1  |
-| IAR Compiler                                              | 9.50.2  |
-| Arm Compiler 6                                            | 6.22    |
-| LLVM compiler                                             | 19.1.5  |
-| wslay library                                             | release-1.1.1  |

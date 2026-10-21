@@ -6,7 +6,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=9"/>
 <meta name="generator" content="Doxygen 1.8.7"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>WebSocket Library: API Reference</title>
+<title>WebSocket Library: WebSocket Library</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -46,7 +46,6 @@ var searchBox = new SearchBox("searchBox", "search",false,'Search');
   <div id="navrow1" class="tabs">
     <ul class="tablist">
       <li><a href="index.html"><span>Home</span></a></li>
-      <li class="current"><a href="modules.html"><span>API&#160;Reference</span></a></li>
       <li>
         <div id="MSearchBox" class="MSearchBoxInactive">
         <span class="left">
@@ -77,7 +76,7 @@ var searchBox = new SearchBox("searchBox", "search",false,'Search');
   </div>
 </div>
 <script type="text/javascript">
-$(document).ready(function(){initNavTree('modules.html','');});
+$(document).ready(function(){initNavTree('md__builds_repo_websocket__r_e_l_e_a_s_e.html','');});
 </script>
 <div id="doc-content">
 <!-- window showing the filter options -->
@@ -96,18 +95,45 @@ $(document).ready(function(){initNavTree('modules.html','');});
 
 <div class="header">
   <div class="headertitle">
-<div class="title">API Reference</div>  </div>
+<div class="title">WebSocket Library </div>  </div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock">The following provides a list of driver API documentation</div><div class="directory">
-<div class="levels">[detail level <span onclick="javascript:toggleLevel(1);">1</span><span onclick="javascript:toggleLevel(2);">2</span>]</div><table class="directory">
-<tr id="row_0_" class="even"><td class="entry"><span style="width:0px;display:inline-block;">&#160;</span><span id="arr_0_" class="arrow" onclick="toggleFolder('0_')">&#9660;</span><a class="el" href="group__group__c__api.html" target="_self">C APIs</a></td><td class="desc"></td></tr>
-<tr id="row_0_0_"><td class="entry"><span style="width:32px;display:inline-block;">&#160;</span><a class="el" href="group__websocket__struct.html" target="_self">Structures and Enumerations</a></td><td class="desc">WebSocket library data structures and type definitions </td></tr>
-<tr id="row_0_1_" class="even"><td class="entry"><span style="width:32px;display:inline-block;">&#160;</span><a class="el" href="group__websocket__defines.html" target="_self">Macros</a></td><td class="desc">WebSocket library preprocessor directives such as results and error codes </td></tr>
-<tr id="row_0_2_"><td class="entry"><span style="width:32px;display:inline-block;">&#160;</span><a class="el" href="group__websocket__api__functions.html" target="_self">Functions</a></td><td class="desc">C APIs provided by the WebSocket library </td></tr>
+<div class="textblock"><h2>What's Included?</h2>
+<p>Refer to the ./README.md "README.md" for a complete description of the WebSocket Library.</p>
+<h2>Known Issues</h2>
+<table class="doxtable">
+<tr>
+<th align="left">Problem </th><th align="left">Workaround  </th></tr>
+<tr>
+<td align="left">WebSocket extensions (compression, per-message-deflate) are not supported </td><td align="left">Currently, no workaround is available. Extension support will be added in a future release. </td></tr>
+<tr>
+<td align="left">Advanced subprotocol negotiation requires manual handling </td><td align="left">Applications should handle complex subprotocol selection manually if required. Enhanced subprotocol support will be added in a future release. </td></tr>
+<tr>
+<td align="left">Maximum frame size is limited to 1MB for memory management </td><td align="left">For applications requiring larger frames, consider implementing application-level message fragmentation. </td></tr>
+<tr>
+<td align="left">PKCS support is not tested on secure platforms. The library has an option to enable PKCS support, which can be used during the TLS connection step, but this configuration is not validated or officially supported. </td><td align="left">Use at your own risk; compatibility and security are not guaranteed. </td></tr>
 </table>
-</div><!-- directory -->
-</div><!-- contents -->
+<h2>Changelog</h2>
+<h3>v1.1.0</h3>
+<ul>
+<li>Documentation updates to make documentation AI-friendly, minor fixes for the assets to make them Hobsification-compatible and minor code update.</li>
+<li>Added MbedTLS v4.2 support</li>
+</ul>
+<h3>v1.0.0</h3>
+<p>This version of WebSocket library supports :</p><ul>
+<li>WebSocket client and server role support (RFC 6455 compliant).</li>
+<li>Secure (WSS) and non-secure (WS) connections.</li>
+<li>TLS/SSL certificate validation for secure connections.</li>
+<li>Multiple clients can connect to the server at the same time.</li>
+<li>Broadcast and direct messaging to clients.</li>
+<li>Event-driven API: receive events for connection, disconnection, messages, errors, and more.</li>
+<li>Works with FreeRTOS and ThreadX (lwIP and NetXSecure).</li>
+<li>Configurable frame size, timeouts, and connection limits.</li>
+<li>Thread-safe and robust resource cleanup.</li>
+<li>Logging and error reporting for easier debugging.</li>
+<li>Example code and documentation for quick start. </li>
+</ul>
+</div></div><!-- contents -->
 </div><!-- doc-content -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath">

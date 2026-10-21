@@ -39,6 +39,7 @@
 
 #ifdef COMPONENT_MBEDTLS
 #include "entropy_poll.h"
+#include "psa/crypto.h"
 #endif
 #ifdef COMPONENT_NETXSECURE
 #include "nx_user.h"
@@ -80,10 +81,14 @@ cy_rslt_t mtb_websocket_get_random_bytes( void* buffer, size_t buffer_length, si
         return MTB_RSLT_MODULE_WEBSOCKET_ERROR;
     }
 
+#ifdef IFX_TF_PSA
+    result =  mbedtls_psa_external_get_random(NULL, (unsigned char*)buffer, buffer_length, &length);
+#else
     result = mbedtls_hardware_poll(NULL, (unsigned char*)buffer, buffer_length, &length);
+#endif
     if(result != 0)
     {
-        mtb_websocket_log_msg(CYLF_MIDDLEWARE, CY_LOG_ERR, "mbedtls_hardware_poll failed \r\n");
+        mtb_websocket_log_msg(CYLF_MIDDLEWARE, CY_LOG_ERR, "Entropy poll failed \r\n");
         return MTB_RSLT_MODULE_WEBSOCKET_ERROR;
     }
 

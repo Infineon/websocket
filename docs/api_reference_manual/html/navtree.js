@@ -1,14 +1,11 @@
 var NAVTREE =
 [
-  [ "WebSocket Library", "index.html", [
-    [ "WebSocket Library Overview", "index.html", null ],
-    [ "API Reference", "modules.html", "modules" ]
-  ] ]
+  [ "WebSocket Library", "index.html", ]
 ];
 
 var NAVTREEINDEX =
 [
-"group__group__c__api.html"
+"index.html"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronisation';

@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['websocket_20library_20overview',['WebSocket Library Overview',['../index.html',1,'']]],
+  ['websocket_20library',['WebSocket Library',['../md__builds_repo_websocket__r_e_l_e_a_s_e.html',1,'']]],
   ['wslay_5fevent_5fcallbacks',['wslay_event_callbacks',['../structwslay__event__callbacks.html',1,'']]],
   ['wslay_5fevent_5ffragmented_5fmsg',['wslay_event_fragmented_msg',['../structwslay__event__fragmented__msg.html',1,'']]],
   ['wslay_5fevent_5fmsg',['wslay_event_msg',['../structwslay__event__msg.html',1,'']]],
